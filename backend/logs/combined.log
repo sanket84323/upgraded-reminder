@@ -1,0 +1,58 @@
+[2026-04-24 00:25:28] [32minfo[39m: ☁️  Cloudinary configured
+[2026-04-24 00:25:29] [31merror[39m: Firebase initialization failed: Failed to parse private key: Error: Invalid PEM formatted message.
+[2026-04-24 00:25:29] [32minfo[39m: 🚀 CampusSync Server running on port 5000 in development mode
+[2026-04-24 00:25:29] [32minfo[39m: 📅 Cron scheduler started
+[2026-04-24 00:25:30] [32minfo[39m: ✅ MongoDB Connected: ac-r9dzahj-shard-00-00.tor22fh.mongodb.net
+[2026-04-24 00:26:21] [31merror[39m: Error: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (P:\college\campussync\backend\node_modules\body-parser\lib\types\json.js:92:19)
+    at P:\college\campussync\backend\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (P:\college\campussync\backend\node_modules\raw-body\index.js:238:16)
+    at done (P:\college\campussync\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (P:\college\campussync\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[2026-04-24 00:26:27] [32minfo[39m: ☁️  Cloudinary configured
+[2026-04-24 00:26:27] [31merror[39m: Firebase initialization failed: Failed to parse private key: Error: Invalid PEM formatted message.
+[2026-04-24 00:26:27] [32minfo[39m: 🚀 CampusSync Server running on port 5000 in development mode
+[2026-04-24 00:26:27] [32minfo[39m: 📅 Cron scheduler started
+[2026-04-24 00:26:28] [32minfo[39m: ✅ MongoDB Connected: ac-r9dzahj-shard-00-00.tor22fh.mongodb.net
+[2026-04-24 00:26:35] [32minfo[39m: ☁️  Cloudinary configured
+[2026-04-24 00:26:35] [31merror[39m: Firebase initialization failed: Failed to parse private key: Error: Invalid PEM formatted message.
+[2026-04-24 00:26:35] [32minfo[39m: 🚀 CampusSync Server running on port 5000 in development mode
+[2026-04-24 00:26:35] [32minfo[39m: 📅 Cron scheduler started
+[2026-04-24 00:26:36] [32minfo[39m: ✅ MongoDB Connected: ac-r9dzahj-shard-00-00.tor22fh.mongodb.net
+[2026-04-24 00:26:45] [32minfo[39m: ::1 - - [23/Apr/2026:18:56:45 +0000] "POST /api/auth/login HTTP/1.1" 200 796 "-" "node"
+[2026-04-24 01:02:48] [33mwarn[39m: MongoDB disconnected. Attempting to reconnect...
+[2026-04-24 01:03:30] [31merror[39m: Scheduler error (scheduled reminders): getaddrinfo ENOTFOUND ac-r9dzahj-shard-00-00.tor22fh.mongodb.net
+[2026-04-24 01:04:30] [31merror[39m: Scheduler error (scheduled reminders): getaddrinfo ENOTFOUND ac-r9dzahj-shard-00-00.tor22fh.mongodb.net
+[2026-04-25 14:08:38] [32minfo[39m: ☁️  Cloudinary configured
+[2026-04-25 14:08:38] [31merror[39m: Firebase initialization failed: Failed to parse private key: Error: Invalid PEM formatted message.
+[2026-04-25 14:08:38] [32minfo[39m: 🚀 CampusSync Server running on port 5000 in development mode
+[2026-04-25 14:08:38] [32minfo[39m: 📅 Cron scheduler started
+[2026-04-25 14:08:42] [32minfo[39m: ✅ MongoDB Connected: ac-r9dzahj-shard-00-00.tor22fh.mongodb.net
+[2026-04-25 14:12:31] [32minfo[39m: ☁️  Cloudinary configured
+[2026-04-25 14:12:31] [31merror[39m: Firebase initialization failed: Failed to parse private key: Error: Invalid PEM formatted message.
+[2026-04-25 14:12:31] [32minfo[39m: 🚀 CampusSync Server running on port 5000 in development mode
+[2026-04-25 14:12:31] [32minfo[39m: 📅 Cron scheduler started
+[2026-04-25 14:12:32] [32minfo[39m: ✅ MongoDB Connected: ac-r9dzahj-shard-00-00.tor22fh.mongodb.net
+[2026-04-25 14:18:57] [32minfo[39m: ::ffff:127.0.0.1 - - [25/Apr/2026:08:48:57 +0000] "POST /api/auth/login HTTP/1.1" 200 796 "http://localhost:57438/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-04-25 14:19:01] [32minfo[39m: ::ffff:127.0.0.1 - - [25/Apr/2026:08:49:01 +0000] "GET /api/dashboard/admin HTTP/1.1" 200 1207 "http://localhost:57438/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-04-25 14:20:43] [32minfo[39m: ::ffff:127.0.0.1 - - [25/Apr/2026:08:50:43 +0000] "POST /api/auth/login HTTP/1.1" 401 55 "http://localhost:57438/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-04-25 14:28:20] [32minfo[39m: ::ffff:127.0.0.1 - - [25/Apr/2026:08:58:20 +0000] "POST /api/auth/login HTTP/1.1" 401 55 "http://localhost:49172/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-04-25 16:14:19] [33mwarn[39m: MongoDB disconnected. Attempting to reconnect...
+[2026-04-25 16:18:15] [32minfo[39m: ::1 - - [25/Apr/2026:10:48:15 +0000] "POST /api/auth/login HTTP/1.1" 200 796 "-" "node"
+[2026-04-25 16:18:59] [32minfo[39m: ☁️  Cloudinary configured
+[2026-04-25 16:19:00] [31merror[39m: Firebase initialization failed: Failed to parse private key: Error: Invalid PEM formatted message.
+[2026-04-25 16:19:00] [32minfo[39m: 🚀 CampusSync Server running on port 5000 in development mode
+[2026-04-25 16:19:00] [32minfo[39m: 📅 Cron scheduler started
+[2026-04-25 16:19:01] [32minfo[39m: ✅ MongoDB Connected: ac-r9dzahj-shard-00-00.tor22fh.mongodb.net
+[2026-04-25 16:27:51] [32minfo[39m: ☁️  Cloudinary configured
+[2026-04-25 16:27:51] [31merror[39m: Firebase initialization failed: Failed to parse private key: Error: Invalid PEM formatted message.
+[2026-04-25 16:27:52] [32minfo[39m: 🚀 CampusSync Server running on port 5000 in development mode
+[2026-04-25 16:27:52] [32minfo[39m: 📅 Cron scheduler started
+[2026-04-25 16:27:53] [32minfo[39m: ✅ MongoDB Connected: ac-r9dzahj-shard-00-00.tor22fh.mongodb.net
+[2026-04-25 16:29:25] [32minfo[39m: ::ffff:127.0.0.1 - - [25/Apr/2026:10:59:25 +0000] "POST /api/auth/login HTTP/1.1" 401 55 "http://localhost:53592/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
