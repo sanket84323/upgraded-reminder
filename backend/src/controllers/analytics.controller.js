@@ -54,4 +54,76 @@ const getAnalytics = async (req, res) => {
   }
 };
 
-module.exports = { getAnalytics };
+const getStudentAnalytics = async (req, res) => {
+  try {
+    const { id } = req.params;
+    const student = await User.findById(id).populate('department', 'name');
+    if (!student) return errorResponse(res, 'Student not found', 404);
+
+    // Get assignments for student's class/section
+    const studentAssignments = await Assignment.find({
+      $or: [
+        { 'targetAudience.type': 'all' },
+        { 'targetAudience.type': 'department', 'targetAudience.department': student.department },
+        { 'targetAudience.type': 'class', 'targetAudience.className': student.className },
+        { 'targetAudience.type': 'section', 'targetAudience.className': student.className, 'targetAudience.section': student.section }
+      ]
+    }).populate('createdBy', 'name').sort({ dueDate: -1 });
+
+    // Stats
+    const totalAssignments = studentAssignments.length;
+    const submittedAssignments = studentAssignments.filter(a => 
+      a.completedBy.some(c => c.userId.toString() === id)
+    );
+    const submittedCount = submittedAssignments.length;
+    const pendingCount = totalAssignments - submittedCount;
+
+    // Notifications stats
+    const totalNotifications = await Notification.countDocuments({ userId: id });
+    const readNotifications = await Notification.countDocuments({ userId: id, readStatus: true });
+    const readRate = totalNotifications > 0 ? Math.round((readNotifications / totalNotifications) * 100) : 0;
+
+    // Map assignments with status for frontend
+    const assignmentsList = studentAssignments.map(a => {
+      const submission = a.completedBy.find(c => c.userId.toString() === id);
+      
+      let status = 'missing';
+      if (submission) {
+        status = 'approved'; // Using 'approved' as default success status for simplicity
+      } else if (new Date(a.dueDate) > new Date()) {
+        status = 'submitted'; // In this app, we treat "to do" as "submitted" for UI purposes if it's pending? 
+        // Actually the UI uses: approved (green), submitted (yellow), missing (red)
+        // Let's use: submission exists -> approved, else if overdue -> missing, else -> submitted (pending)
+        status = 'submitted'; 
+      } else {
+        status = 'missing';
+      }
+
+      return {
+        _id: a._id,
+        title: a.title,
+        dueDate: a.dueDate,
+        teacher: a.createdBy?.name || 'Unknown',
+        status: status,
+        submissionNote: submission?.note || ''
+      };
+    });
+
+    return successResponse(res, {
+      student,
+      stats: {
+        totalAssignments,
+        submitted: submittedCount,
+        pending: pendingCount,
+        readNotifications,
+        totalNotifications,
+        readRate
+      },
+      assignments: assignmentsList
+    }, 'Student analytics retrieved');
+  } catch (error) {
+    return errorResponse(res, error.message, 500);
+  }
+};
+
+module.exports = { getAnalytics, getStudentAnalytics };
